@@ -1,0 +1,1237 @@
+2026-12-02 14:04:42,352 - INFO - Scraper pipeline started
+2026-12-02 14:04:42,352 - INFO - Starting page 1
+2026-12-02 14:04:45,239 - INFO - Successfully fetched: https://books.toscrape.com/
+2026-12-02 14:04:45,254 - INFO - Extracted 20 books
+2026-12-02 14:04:45,255 - INFO - Completed page 1. Total collected: 20
+2026-12-02 14:04:45,255 - INFO - Starting page 2
+2026-12-02 14:04:46,738 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-2.html
+2026-12-02 14:04:46,754 - INFO - Extracted 20 books
+2026-12-02 14:04:46,755 - INFO - Completed page 2. Total collected: 40
+2026-12-02 14:04:46,755 - INFO - Starting page 3
+2026-12-02 14:04:48,223 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-3.html
+2026-12-02 14:04:48,261 - INFO - Extracted 20 books
+2026-12-02 14:04:48,261 - INFO - Completed page 3. Total collected: 60
+2026-12-02 14:04:48,262 - INFO - Starting page 4
+2026-12-02 14:04:50,699 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-4.html
+2026-12-02 14:04:50,718 - INFO - Extracted 20 books
+2026-12-02 14:04:50,719 - INFO - Completed page 4. Total collected: 80
+2026-12-02 14:04:50,720 - INFO - Starting page 5
+2026-12-02 14:04:52,632 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-5.html
+2026-12-02 14:04:52,658 - INFO - Extracted 20 books
+2026-12-02 14:04:52,658 - INFO - Completed page 5. Total collected: 100
+2026-12-02 14:04:52,658 - INFO - Starting page 6
+2026-12-02 14:04:54,821 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-6.html
+2026-12-02 14:04:54,842 - INFO - Extracted 20 books
+2026-12-02 14:04:54,843 - INFO - Completed page 6. Total collected: 120
+2026-12-02 14:04:54,843 - INFO - Starting page 7
+2026-12-02 14:04:56,617 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-7.html
+2026-12-02 14:04:56,640 - INFO - Extracted 20 books
+2026-12-02 14:04:56,641 - INFO - Completed page 7. Total collected: 140
+2026-12-02 14:04:56,641 - INFO - Starting page 8
+2026-12-02 14:04:58,197 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-8.html
+2026-12-02 14:04:58,226 - INFO - Extracted 20 books
+2026-12-02 14:04:58,226 - INFO - Completed page 8. Total collected: 160
+2026-12-02 14:04:58,227 - INFO - Starting page 9
+2026-12-02 14:04:59,869 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-9.html
+2026-12-02 14:04:59,895 - INFO - Extracted 20 books
+2026-12-02 14:04:59,896 - INFO - Completed page 9. Total collected: 180
+2026-12-02 14:04:59,896 - INFO - Starting page 10
+2026-12-02 14:05:01,701 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-10.html
+2026-12-02 14:05:01,718 - INFO - Extracted 20 books
+2026-12-02 14:05:01,719 - INFO - Completed page 10. Total collected: 200
+2026-12-02 14:05:01,719 - INFO - Starting page 11
+2026-12-02 14:05:03,168 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-11.html
+2026-12-02 14:05:03,192 - INFO - Extracted 20 books
+2026-12-02 14:05:03,192 - INFO - Completed page 11. Total collected: 220
+2026-12-02 14:05:03,192 - INFO - Starting page 12
+2026-12-02 14:05:05,143 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-12.html
+2026-12-02 14:05:05,166 - INFO - Extracted 20 books
+2026-12-02 14:05:05,167 - INFO - Completed page 12. Total collected: 240
+2026-12-02 14:05:05,167 - INFO - Starting page 13
+2026-12-02 14:05:06,885 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-13.html
+2026-12-02 14:05:06,907 - INFO - Extracted 20 books
+2026-12-02 14:05:06,907 - INFO - Completed page 13. Total collected: 260
+2026-12-02 14:05:06,908 - INFO - Starting page 14
+2026-12-02 14:05:08,433 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-14.html
+2026-12-02 14:05:08,451 - INFO - Extracted 20 books
+2026-12-02 14:05:08,452 - INFO - Completed page 14. Total collected: 280
+2026-12-02 14:05:08,452 - INFO - Starting page 15
+2026-12-02 14:05:10,159 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-15.html
+2026-12-02 14:05:10,175 - INFO - Extracted 20 books
+2026-12-02 14:05:10,175 - INFO - Completed page 15. Total collected: 300
+2026-12-02 14:05:10,175 - INFO - Starting page 16
+2026-12-02 14:05:11,701 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-16.html
+2026-12-02 14:05:11,727 - INFO - Extracted 20 books
+2026-12-02 14:05:11,728 - INFO - Completed page 16. Total collected: 320
+2026-12-02 14:05:11,728 - INFO - Starting page 17
+2026-12-02 14:05:13,245 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-17.html
+2026-12-02 14:05:13,274 - INFO - Extracted 20 books
+2026-12-02 14:05:13,274 - INFO - Completed page 17. Total collected: 340
+2026-12-02 14:05:13,274 - INFO - Starting page 18
+2026-12-02 14:05:14,975 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-18.html
+2026-12-02 14:05:14,998 - INFO - Extracted 20 books
+2026-12-02 14:05:14,999 - INFO - Completed page 18. Total collected: 360
+2026-12-02 14:05:14,999 - INFO - Starting page 19
+2026-12-02 14:05:16,607 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-19.html
+2026-12-02 14:05:16,627 - INFO - Extracted 20 books
+2026-12-02 14:05:16,628 - INFO - Completed page 19. Total collected: 380
+2026-12-02 14:05:16,628 - INFO - Starting page 20
+2026-12-02 14:05:18,020 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-20.html
+2026-12-02 14:05:18,043 - INFO - Extracted 20 books
+2026-12-02 14:05:18,043 - INFO - Completed page 20. Total collected: 400
+2026-12-02 14:05:18,044 - INFO - Starting page 21
+2026-12-02 14:05:19,999 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-21.html
+2026-12-02 14:05:20,021 - INFO - Extracted 20 books
+2026-12-02 14:05:20,021 - INFO - Completed page 21. Total collected: 420
+2026-12-02 14:05:20,022 - INFO - Starting page 22
+2026-12-02 14:05:22,409 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-22.html
+2026-12-02 14:05:22,430 - INFO - Extracted 20 books
+2026-12-02 14:05:22,430 - INFO - Completed page 22. Total collected: 440
+2026-12-02 14:05:22,431 - INFO - Starting page 23
+2026-12-02 14:05:23,842 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-23.html
+2026-12-02 14:05:23,864 - INFO - Extracted 20 books
+2026-12-02 14:05:23,865 - INFO - Completed page 23. Total collected: 460
+2026-12-02 14:05:23,865 - INFO - Starting page 24
+2026-12-02 14:05:25,452 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-24.html
+2026-12-02 14:05:25,475 - INFO - Extracted 20 books
+2026-12-02 14:05:25,476 - INFO - Completed page 24. Total collected: 480
+2026-12-02 14:05:25,476 - INFO - Starting page 25
+2026-12-02 14:05:27,290 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-25.html
+2026-12-02 14:05:27,310 - INFO - Extracted 20 books
+2026-12-02 14:05:27,311 - INFO - Completed page 25. Total collected: 500
+2026-12-02 14:05:27,311 - INFO - Starting page 26
+2026-12-02 14:05:28,913 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-26.html
+2026-12-02 14:05:28,940 - INFO - Extracted 20 books
+2026-12-02 14:05:28,940 - INFO - Completed page 26. Total collected: 520
+2026-12-02 14:05:28,940 - INFO - Starting page 27
+2026-12-02 14:05:30,468 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-27.html
+2026-12-02 14:05:30,482 - INFO - Extracted 20 books
+2026-12-02 14:05:30,483 - INFO - Completed page 27. Total collected: 540
+2026-12-02 14:05:30,483 - INFO - Starting page 28
+2026-12-02 14:05:32,043 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-28.html
+2026-12-02 14:05:32,065 - INFO - Extracted 20 books
+2026-12-02 14:05:32,065 - INFO - Completed page 28. Total collected: 560
+2026-12-02 14:05:32,065 - INFO - Starting page 29
+2026-12-02 14:05:33,816 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-29.html
+2026-12-02 14:05:33,834 - INFO - Extracted 20 books
+2026-12-02 14:05:33,834 - INFO - Completed page 29. Total collected: 580
+2026-12-02 14:05:33,835 - INFO - Starting page 30
+2026-12-02 14:05:36,190 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-30.html
+2026-12-02 14:05:36,215 - INFO - Extracted 20 books
+2026-12-02 14:05:36,215 - INFO - Completed page 30. Total collected: 600
+2026-12-02 14:05:36,215 - INFO - Starting page 31
+2026-12-02 14:05:38,559 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-31.html
+2026-12-02 14:05:38,583 - INFO - Extracted 20 books
+2026-12-02 14:05:38,584 - INFO - Completed page 31. Total collected: 620
+2026-12-02 14:05:38,584 - INFO - Starting page 32
+2026-12-02 14:05:40,489 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-32.html
+2026-12-02 14:05:40,514 - INFO - Extracted 20 books
+2026-12-02 14:05:40,515 - INFO - Completed page 32. Total collected: 640
+2026-12-02 14:05:40,515 - INFO - Starting page 33
+2026-12-02 14:05:42,677 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-33.html
+2026-12-02 14:05:42,702 - INFO - Extracted 20 books
+2026-12-02 14:05:42,702 - INFO - Completed page 33. Total collected: 660
+2026-12-02 14:05:42,702 - INFO - Starting page 34
+2026-12-02 14:05:46,070 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-34.html
+2026-12-02 14:05:46,095 - INFO - Extracted 20 books
+2026-12-02 14:05:46,095 - INFO - Completed page 34. Total collected: 680
+2026-12-02 14:05:46,095 - INFO - Starting page 35
+2026-12-02 14:05:48,424 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-35.html
+2026-12-02 14:05:48,448 - INFO - Extracted 20 books
+2026-12-02 14:05:48,448 - INFO - Completed page 35. Total collected: 700
+2026-12-02 14:05:48,448 - INFO - Starting page 36
+2026-12-02 14:05:50,977 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-36.html
+2026-12-02 14:05:51,001 - INFO - Extracted 20 books
+2026-12-02 14:05:51,001 - INFO - Completed page 36. Total collected: 720
+2026-12-02 14:05:51,002 - INFO - Starting page 37
+2026-12-02 14:05:52,575 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-37.html
+2026-12-02 14:05:52,603 - INFO - Extracted 20 books
+2026-12-02 14:05:52,603 - INFO - Completed page 37. Total collected: 740
+2026-12-02 14:05:52,603 - INFO - Starting page 38
+2026-12-02 14:05:54,193 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-38.html
+2026-12-02 14:05:54,217 - INFO - Extracted 20 books
+2026-12-02 14:05:54,217 - INFO - Completed page 38. Total collected: 760
+2026-12-02 14:05:54,217 - INFO - Starting page 39
+2026-12-02 14:05:55,799 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-39.html
+2026-12-02 14:05:55,823 - INFO - Extracted 20 books
+2026-12-02 14:05:55,824 - INFO - Completed page 39. Total collected: 780
+2026-12-02 14:05:55,824 - INFO - Starting page 40
+2026-12-02 14:05:57,361 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-40.html
+2026-12-02 14:05:57,384 - INFO - Extracted 20 books
+2026-12-02 14:05:57,385 - INFO - Completed page 40. Total collected: 800
+2026-12-02 14:05:57,385 - INFO - Starting page 41
+2026-12-02 14:05:59,032 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-41.html
+2026-12-02 14:05:59,056 - INFO - Extracted 20 books
+2026-12-02 14:05:59,056 - INFO - Completed page 41. Total collected: 820
+2026-12-02 14:05:59,057 - INFO - Starting page 42
+2026-12-02 14:06:00,955 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-42.html
+2026-12-02 14:06:00,982 - INFO - Extracted 20 books
+2026-12-02 14:06:00,982 - INFO - Completed page 42. Total collected: 840
+2026-12-02 14:06:00,983 - INFO - Starting page 43
+2026-12-02 14:06:02,668 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-43.html
+2026-12-02 14:06:02,691 - INFO - Extracted 20 books
+2026-12-02 14:06:02,691 - INFO - Completed page 43. Total collected: 860
+2026-12-02 14:06:02,692 - INFO - Starting page 44
+2026-12-02 14:06:04,242 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-44.html
+2026-12-02 14:06:04,264 - INFO - Extracted 20 books
+2026-12-02 14:06:04,264 - INFO - Completed page 44. Total collected: 880
+2026-12-02 14:06:04,264 - INFO - Starting page 45
+2026-12-02 14:06:06,526 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-45.html
+2026-12-02 14:06:06,551 - INFO - Extracted 20 books
+2026-12-02 14:06:06,551 - INFO - Completed page 45. Total collected: 900
+2026-12-02 14:06:06,551 - INFO - Starting page 46
+2026-12-02 14:06:08,222 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-46.html
+2026-12-02 14:06:08,244 - INFO - Extracted 20 books
+2026-12-02 14:06:08,244 - INFO - Completed page 46. Total collected: 920
+2026-12-02 14:06:08,244 - INFO - Starting page 47
+2026-12-02 14:06:10,142 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-47.html
+2026-12-02 14:06:10,166 - INFO - Extracted 20 books
+2026-12-02 14:06:10,166 - INFO - Completed page 47. Total collected: 940
+2026-12-02 14:06:10,166 - INFO - Starting page 48
+2026-12-02 14:06:11,838 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-48.html
+2026-12-02 14:06:11,864 - INFO - Extracted 20 books
+2026-12-02 14:06:11,864 - INFO - Completed page 48. Total collected: 960
+2026-12-02 14:06:11,864 - INFO - Starting page 49
+2026-12-02 14:06:13,524 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-49.html
+2026-12-02 14:06:13,544 - INFO - Extracted 20 books
+2026-12-02 14:06:13,545 - INFO - Completed page 49. Total collected: 980
+2026-12-02 14:06:13,545 - INFO - Starting page 50
+2026-12-02 14:06:16,196 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-50.html
+2026-12-02 14:06:16,219 - INFO - Extracted 20 books
+2026-12-02 14:06:16,220 - INFO - Completed page 50. Total collected: 1000
+2026-12-02 14:06:16,220 - INFO - Starting page 51
+2026-12-02 14:06:17,157 - ERROR - Request failed for https://books.toscrape.com/catalogue/page-51.html: 404 Client Error: Not Found for url: https://books.toscrape.com/catalogue/page-51.html
+2026-12-02 14:06:17,159 - INFO - Stopping pagination at page 51
+2026-12-02 14:06:17,165 - INFO - Successfully saved 1000 books to books.csv
+2026-12-02 14:06:17,165 - INFO - Scraper pipeline finished. Total books: 1000
+2026-12-02 14:18:42,363 - INFO - Scraper pipeline started
+2026-12-02 14:18:42,363 - INFO - Starting page 1
+2026-12-02 14:18:43,889 - INFO - Successfully fetched: https://books.toscrape.com/
+2026-12-02 14:18:43,904 - INFO - Extracted 20 books
+2026-12-02 14:18:43,905 - INFO - Completed page 1. Total collected: 20
+2026-12-02 14:18:43,905 - INFO - Starting page 2
+2026-12-02 14:18:44,791 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-2.html
+2026-12-02 14:18:44,807 - INFO - Extracted 20 books
+2026-12-02 14:18:44,807 - INFO - Completed page 2. Total collected: 40
+2026-12-02 14:18:44,807 - INFO - Starting page 3
+2026-12-02 14:18:45,462 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-3.html
+2026-12-02 14:18:45,485 - INFO - Extracted 20 books
+2026-12-02 14:18:45,485 - INFO - Completed page 3. Total collected: 60
+2026-12-02 14:18:45,485 - INFO - Starting page 4
+2026-12-02 14:18:46,038 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-4.html
+2026-12-02 14:18:46,057 - INFO - Extracted 20 books
+2026-12-02 14:18:46,058 - INFO - Completed page 4. Total collected: 80
+2026-12-02 14:18:46,058 - INFO - Starting page 5
+2026-12-02 14:18:46,613 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-5.html
+2026-12-02 14:18:46,629 - INFO - Extracted 20 books
+2026-12-02 14:18:46,629 - INFO - Completed page 5. Total collected: 100
+2026-12-02 14:18:46,629 - INFO - Starting page 6
+2026-12-02 14:18:47,189 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-6.html
+2026-12-02 14:18:47,207 - INFO - Extracted 20 books
+2026-12-02 14:18:47,207 - INFO - Completed page 6. Total collected: 120
+2026-12-02 14:18:47,207 - INFO - Starting page 7
+2026-12-02 14:18:47,509 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-7.html
+2026-12-02 14:18:47,541 - INFO - Extracted 20 books
+2026-12-02 14:18:47,542 - INFO - Completed page 7. Total collected: 140
+2026-12-02 14:18:47,542 - INFO - Starting page 8
+2026-12-02 14:18:47,828 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-8.html
+2026-12-02 14:18:47,895 - INFO - Extracted 20 books
+2026-12-02 14:18:47,895 - INFO - Completed page 8. Total collected: 160
+2026-12-02 14:18:47,895 - INFO - Starting page 9
+2026-12-02 14:18:48,290 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-9.html
+2026-12-02 14:18:48,314 - INFO - Extracted 20 books
+2026-12-02 14:18:48,315 - INFO - Completed page 9. Total collected: 180
+2026-12-02 14:18:48,315 - INFO - Starting page 10
+2026-12-02 14:18:48,602 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-10.html
+2026-12-02 14:18:48,646 - INFO - Extracted 20 books
+2026-12-02 14:18:48,647 - INFO - Completed page 10. Total collected: 200
+2026-12-02 14:18:48,648 - INFO - Starting page 11
+2026-12-02 14:18:49,019 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-11.html
+2026-12-02 14:18:49,067 - INFO - Extracted 20 books
+2026-12-02 14:18:49,067 - INFO - Completed page 11. Total collected: 220
+2026-12-02 14:18:49,068 - INFO - Starting page 12
+2026-12-02 14:18:49,367 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-12.html
+2026-12-02 14:18:49,397 - INFO - Extracted 20 books
+2026-12-02 14:18:49,398 - INFO - Completed page 12. Total collected: 240
+2026-12-02 14:18:49,398 - INFO - Starting page 13
+2026-12-02 14:18:49,703 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-13.html
+2026-12-02 14:18:49,727 - INFO - Extracted 20 books
+2026-12-02 14:18:49,728 - INFO - Completed page 13. Total collected: 260
+2026-12-02 14:18:49,728 - INFO - Starting page 14
+2026-12-02 14:18:50,097 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-14.html
+2026-12-02 14:18:50,141 - INFO - Extracted 20 books
+2026-12-02 14:18:50,141 - INFO - Completed page 14. Total collected: 280
+2026-12-02 14:18:50,142 - INFO - Starting page 15
+2026-12-02 14:18:50,435 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-15.html
+2026-12-02 14:18:50,478 - INFO - Extracted 20 books
+2026-12-02 14:18:50,479 - INFO - Completed page 15. Total collected: 300
+2026-12-02 14:18:50,479 - INFO - Starting page 16
+2026-12-02 14:18:51,138 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-16.html
+2026-12-02 14:18:51,198 - INFO - Extracted 20 books
+2026-12-02 14:18:51,199 - INFO - Completed page 16. Total collected: 320
+2026-12-02 14:18:51,199 - INFO - Starting page 17
+2026-12-02 14:18:51,812 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-17.html
+2026-12-02 14:18:51,849 - INFO - Extracted 20 books
+2026-12-02 14:18:51,849 - INFO - Completed page 17. Total collected: 340
+2026-12-02 14:18:51,850 - INFO - Starting page 18
+2026-12-02 14:18:52,447 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-18.html
+2026-12-02 14:18:52,502 - INFO - Extracted 20 books
+2026-12-02 14:18:52,503 - INFO - Completed page 18. Total collected: 360
+2026-12-02 14:18:52,503 - INFO - Starting page 19
+2026-12-02 14:18:53,229 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-19.html
+2026-12-02 14:18:53,271 - INFO - Extracted 20 books
+2026-12-02 14:18:53,272 - INFO - Completed page 19. Total collected: 380
+2026-12-02 14:18:53,272 - INFO - Starting page 20
+2026-12-02 14:18:53,900 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-20.html
+2026-12-02 14:18:53,941 - INFO - Extracted 20 books
+2026-12-02 14:18:53,942 - INFO - Completed page 20. Total collected: 400
+2026-12-02 14:18:53,942 - INFO - Starting page 21
+2026-12-02 14:18:54,323 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-21.html
+2026-12-02 14:18:54,343 - INFO - Extracted 20 books
+2026-12-02 14:18:54,344 - INFO - Completed page 21. Total collected: 420
+2026-12-02 14:18:54,345 - INFO - Starting page 22
+2026-12-02 14:18:54,673 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-22.html
+2026-12-02 14:18:54,712 - INFO - Extracted 20 books
+2026-12-02 14:18:54,713 - INFO - Completed page 22. Total collected: 440
+2026-12-02 14:18:54,713 - INFO - Starting page 23
+2026-12-02 14:18:55,249 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-23.html
+2026-12-02 14:18:55,302 - INFO - Extracted 20 books
+2026-12-02 14:18:55,302 - INFO - Completed page 23. Total collected: 460
+2026-12-02 14:18:55,303 - INFO - Starting page 24
+2026-12-02 14:18:55,584 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-24.html
+2026-12-02 14:18:55,623 - INFO - Extracted 20 books
+2026-12-02 14:18:55,624 - INFO - Completed page 24. Total collected: 480
+2026-12-02 14:18:55,624 - INFO - Starting page 25
+2026-12-02 14:18:56,348 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-25.html
+2026-12-02 14:18:56,396 - INFO - Extracted 20 books
+2026-12-02 14:18:56,397 - INFO - Completed page 25. Total collected: 500
+2026-12-02 14:18:56,398 - INFO - Starting page 26
+2026-12-02 14:18:56,832 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-26.html
+2026-12-02 14:18:56,883 - INFO - Extracted 20 books
+2026-12-02 14:18:56,884 - INFO - Completed page 26. Total collected: 520
+2026-12-02 14:18:56,884 - INFO - Starting page 27
+2026-12-02 14:18:57,171 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-27.html
+2026-12-02 14:18:57,207 - INFO - Extracted 20 books
+2026-12-02 14:18:57,208 - INFO - Completed page 27. Total collected: 540
+2026-12-02 14:18:57,208 - INFO - Starting page 28
+2026-12-02 14:18:57,599 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-28.html
+2026-12-02 14:18:57,623 - INFO - Extracted 20 books
+2026-12-02 14:18:57,624 - INFO - Completed page 28. Total collected: 560
+2026-12-02 14:18:57,624 - INFO - Starting page 29
+2026-12-02 14:18:57,985 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-29.html
+2026-12-02 14:18:58,025 - INFO - Extracted 20 books
+2026-12-02 14:18:58,026 - INFO - Completed page 29. Total collected: 580
+2026-12-02 14:18:58,027 - INFO - Starting page 30
+2026-12-02 14:18:58,412 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-30.html
+2026-12-02 14:18:58,455 - INFO - Extracted 20 books
+2026-12-02 14:18:58,456 - INFO - Completed page 30. Total collected: 600
+2026-12-02 14:18:58,456 - INFO - Starting page 31
+2026-12-02 14:18:58,739 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-31.html
+2026-12-02 14:18:58,758 - INFO - Extracted 20 books
+2026-12-02 14:18:58,759 - INFO - Completed page 31. Total collected: 620
+2026-12-02 14:18:58,759 - INFO - Starting page 32
+2026-12-02 14:18:59,421 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-32.html
+2026-12-02 14:18:59,437 - INFO - Extracted 20 books
+2026-12-02 14:18:59,438 - INFO - Completed page 32. Total collected: 640
+2026-12-02 14:18:59,438 - INFO - Starting page 33
+2026-12-02 14:19:00,135 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-33.html
+2026-12-02 14:19:00,159 - INFO - Extracted 20 books
+2026-12-02 14:19:00,159 - INFO - Completed page 33. Total collected: 660
+2026-12-02 14:19:00,160 - INFO - Starting page 34
+2026-12-02 14:19:00,846 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-34.html
+2026-12-02 14:19:00,862 - INFO - Extracted 20 books
+2026-12-02 14:19:00,862 - INFO - Completed page 34. Total collected: 680
+2026-12-02 14:19:00,862 - INFO - Starting page 35
+2026-12-02 14:19:01,445 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-35.html
+2026-12-02 14:19:01,465 - INFO - Extracted 20 books
+2026-12-02 14:19:01,466 - INFO - Completed page 35. Total collected: 700
+2026-12-02 14:19:01,466 - INFO - Starting page 36
+2026-12-02 14:19:02,038 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-36.html
+2026-12-02 14:19:02,060 - INFO - Extracted 20 books
+2026-12-02 14:19:02,060 - INFO - Completed page 36. Total collected: 720
+2026-12-02 14:19:02,060 - INFO - Starting page 37
+2026-12-02 14:19:02,677 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-37.html
+2026-12-02 14:19:02,694 - INFO - Extracted 20 books
+2026-12-02 14:19:02,694 - INFO - Completed page 37. Total collected: 740
+2026-12-02 14:19:02,694 - INFO - Starting page 38
+2026-12-02 14:19:03,376 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-38.html
+2026-12-02 14:19:03,393 - INFO - Extracted 20 books
+2026-12-02 14:19:03,393 - INFO - Completed page 38. Total collected: 760
+2026-12-02 14:19:03,394 - INFO - Starting page 39
+2026-12-02 14:19:03,722 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-39.html
+2026-12-02 14:19:03,738 - INFO - Extracted 20 books
+2026-12-02 14:19:03,739 - INFO - Completed page 39. Total collected: 780
+2026-12-02 14:19:03,739 - INFO - Starting page 40
+2026-12-02 14:19:04,071 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-40.html
+2026-12-02 14:19:04,094 - INFO - Extracted 20 books
+2026-12-02 14:19:04,094 - INFO - Completed page 40. Total collected: 800
+2026-12-02 14:19:04,094 - INFO - Starting page 41
+2026-12-02 14:19:04,684 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-41.html
+2026-12-02 14:19:04,703 - INFO - Extracted 20 books
+2026-12-02 14:19:04,704 - INFO - Completed page 41. Total collected: 820
+2026-12-02 14:19:04,704 - INFO - Starting page 42
+2026-12-02 14:19:05,087 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-42.html
+2026-12-02 14:19:05,102 - INFO - Extracted 20 books
+2026-12-02 14:19:05,102 - INFO - Completed page 42. Total collected: 840
+2026-12-02 14:19:05,103 - INFO - Starting page 43
+2026-12-02 14:19:05,565 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-43.html
+2026-12-02 14:19:05,603 - INFO - Extracted 20 books
+2026-12-02 14:19:05,603 - INFO - Completed page 43. Total collected: 860
+2026-12-02 14:19:05,603 - INFO - Starting page 44
+2026-12-02 14:19:06,008 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-44.html
+2026-12-02 14:19:06,024 - INFO - Extracted 20 books
+2026-12-02 14:19:06,024 - INFO - Completed page 44. Total collected: 880
+2026-12-02 14:19:06,024 - INFO - Starting page 45
+2026-12-02 14:19:06,415 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-45.html
+2026-12-02 14:19:06,434 - INFO - Extracted 20 books
+2026-12-02 14:19:06,434 - INFO - Completed page 45. Total collected: 900
+2026-12-02 14:19:06,435 - INFO - Starting page 46
+2026-12-02 14:19:06,828 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-46.html
+2026-12-02 14:19:06,844 - INFO - Extracted 20 books
+2026-12-02 14:19:06,844 - INFO - Completed page 46. Total collected: 920
+2026-12-02 14:19:06,844 - INFO - Starting page 47
+2026-12-02 14:19:07,984 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-47.html
+2026-12-02 14:19:08,003 - INFO - Extracted 20 books
+2026-12-02 14:19:08,003 - INFO - Completed page 47. Total collected: 940
+2026-12-02 14:19:08,003 - INFO - Starting page 48
+2026-12-02 14:19:08,573 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-48.html
+2026-12-02 14:19:08,593 - INFO - Extracted 20 books
+2026-12-02 14:19:08,593 - INFO - Completed page 48. Total collected: 960
+2026-12-02 14:19:08,594 - INFO - Starting page 49
+2026-12-02 14:19:09,216 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-49.html
+2026-12-02 14:19:09,235 - INFO - Extracted 20 books
+2026-12-02 14:19:09,235 - INFO - Completed page 49. Total collected: 980
+2026-12-02 14:19:09,235 - INFO - Starting page 50
+2026-12-02 14:19:09,815 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-50.html
+2026-12-02 14:19:09,833 - INFO - Extracted 20 books
+2026-12-02 14:19:09,834 - INFO - Completed page 50. Total collected: 1000
+2026-12-02 14:19:09,834 - INFO - Starting page 51
+2026-12-02 14:19:10,264 - ERROR - Request failed for https://books.toscrape.com/catalogue/page-51.html: 404 Client Error: Not Found for url: https://books.toscrape.com/catalogue/page-51.html
+2026-12-02 14:19:10,264 - INFO - Stopping pagination at page 51
+2026-12-02 14:19:10,296 - INFO - Successfully saved 1000 books to books.csv
+2026-12-02 14:19:10,296 - INFO - Scraper pipeline finished. Total books: 1000
+2026-12-02 14:32:11,219 - INFO - Scraper pipeline started
+2026-12-02 14:32:11,219 - INFO - Starting page 1
+2026-12-02 14:32:12,836 - INFO - Successfully fetched: https://books.toscrape.com/
+2026-12-02 14:32:12,869 - INFO - Extracted 20 books
+2026-12-02 14:32:12,870 - INFO - Completed page 1. Total collected: 20
+2026-12-02 14:32:12,870 - INFO - Starting page 2
+2026-12-02 14:32:13,173 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-2.html
+2026-12-02 14:32:13,201 - INFO - Extracted 20 books
+2026-12-02 14:32:13,201 - INFO - Completed page 2. Total collected: 40
+2026-12-02 14:32:13,202 - INFO - Starting page 3
+2026-12-02 14:32:13,502 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-3.html
+2026-12-02 14:32:13,536 - INFO - Extracted 20 books
+2026-12-02 14:32:13,536 - INFO - Completed page 3. Total collected: 60
+2026-12-02 14:32:13,537 - INFO - Starting page 4
+2026-12-02 14:32:13,931 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-4.html
+2026-12-02 14:32:13,959 - INFO - Extracted 20 books
+2026-12-02 14:32:13,959 - INFO - Completed page 4. Total collected: 80
+2026-12-02 14:32:13,960 - INFO - Starting page 5
+2026-12-02 14:32:14,270 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-5.html
+2026-12-02 14:32:14,300 - INFO - Extracted 20 books
+2026-12-02 14:32:14,300 - INFO - Completed page 5. Total collected: 100
+2026-12-02 14:32:14,301 - INFO - Starting page 6
+2026-12-02 14:32:14,604 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-6.html
+2026-12-02 14:32:14,633 - INFO - Extracted 20 books
+2026-12-02 14:32:14,633 - INFO - Completed page 6. Total collected: 120
+2026-12-02 14:32:14,634 - INFO - Starting page 7
+2026-12-02 14:32:14,937 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-7.html
+2026-12-02 14:32:14,972 - INFO - Extracted 20 books
+2026-12-02 14:32:14,973 - INFO - Completed page 7. Total collected: 140
+2026-12-02 14:32:14,973 - INFO - Starting page 8
+2026-12-02 14:32:15,284 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-8.html
+2026-12-02 14:32:15,330 - INFO - Extracted 20 books
+2026-12-02 14:32:15,331 - INFO - Completed page 8. Total collected: 160
+2026-12-02 14:32:15,331 - INFO - Starting page 9
+2026-12-02 14:32:15,629 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-9.html
+2026-12-02 14:32:15,651 - INFO - Extracted 20 books
+2026-12-02 14:32:15,652 - INFO - Completed page 9. Total collected: 180
+2026-12-02 14:32:15,652 - INFO - Starting page 10
+2026-12-02 14:32:15,952 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-10.html
+2026-12-02 14:32:15,982 - INFO - Extracted 20 books
+2026-12-02 14:32:15,982 - INFO - Completed page 10. Total collected: 200
+2026-12-02 14:32:15,983 - INFO - Starting page 11
+2026-12-02 14:32:16,281 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-11.html
+2026-12-02 14:32:16,314 - INFO - Extracted 20 books
+2026-12-02 14:32:16,314 - INFO - Completed page 11. Total collected: 220
+2026-12-02 14:32:16,315 - INFO - Starting page 12
+2026-12-02 14:32:16,689 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-12.html
+2026-12-02 14:32:16,718 - INFO - Extracted 20 books
+2026-12-02 14:32:16,719 - INFO - Completed page 12. Total collected: 240
+2026-12-02 14:32:16,719 - INFO - Starting page 13
+2026-12-02 14:32:17,024 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-13.html
+2026-12-02 14:32:17,054 - INFO - Extracted 20 books
+2026-12-02 14:32:17,055 - INFO - Completed page 13. Total collected: 260
+2026-12-02 14:32:17,055 - INFO - Starting page 14
+2026-12-02 14:32:17,748 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-14.html
+2026-12-02 14:32:17,777 - INFO - Extracted 20 books
+2026-12-02 14:32:17,777 - INFO - Completed page 14. Total collected: 280
+2026-12-02 14:32:17,778 - INFO - Starting page 15
+2026-12-02 14:32:18,081 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-15.html
+2026-12-02 14:32:18,108 - INFO - Extracted 20 books
+2026-12-02 14:32:18,109 - INFO - Completed page 15. Total collected: 300
+2026-12-02 14:32:18,110 - INFO - Starting page 16
+2026-12-02 14:32:18,468 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-16.html
+2026-12-02 14:32:18,497 - INFO - Extracted 20 books
+2026-12-02 14:32:18,497 - INFO - Completed page 16. Total collected: 320
+2026-12-02 14:32:18,498 - INFO - Starting page 17
+2026-12-02 14:32:18,805 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-17.html
+2026-12-02 14:32:18,831 - INFO - Extracted 20 books
+2026-12-02 14:32:18,832 - INFO - Completed page 17. Total collected: 340
+2026-12-02 14:32:18,832 - INFO - Starting page 18
+2026-12-02 14:32:19,316 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-18.html
+2026-12-02 14:32:19,354 - INFO - Extracted 20 books
+2026-12-02 14:32:19,354 - INFO - Completed page 18. Total collected: 360
+2026-12-02 14:32:19,354 - INFO - Starting page 19
+2026-12-02 14:32:19,653 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-19.html
+2026-12-02 14:32:19,682 - INFO - Extracted 20 books
+2026-12-02 14:32:19,683 - INFO - Completed page 19. Total collected: 380
+2026-12-02 14:32:19,683 - INFO - Starting page 20
+2026-12-02 14:32:20,005 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-20.html
+2026-12-02 14:32:20,034 - INFO - Extracted 20 books
+2026-12-02 14:32:20,034 - INFO - Completed page 20. Total collected: 400
+2026-12-02 14:32:20,035 - INFO - Starting page 21
+2026-12-02 14:32:20,409 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-21.html
+2026-12-02 14:32:20,440 - INFO - Extracted 20 books
+2026-12-02 14:32:20,441 - INFO - Completed page 21. Total collected: 420
+2026-12-02 14:32:20,441 - INFO - Starting page 22
+2026-12-02 14:32:20,876 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-22.html
+2026-12-02 14:32:20,907 - INFO - Extracted 20 books
+2026-12-02 14:32:20,908 - INFO - Completed page 22. Total collected: 440
+2026-12-02 14:32:20,908 - INFO - Starting page 23
+2026-12-02 14:32:21,206 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-23.html
+2026-12-02 14:32:21,236 - INFO - Extracted 20 books
+2026-12-02 14:32:21,236 - INFO - Completed page 23. Total collected: 460
+2026-12-02 14:32:21,236 - INFO - Starting page 24
+2026-12-02 14:32:21,528 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-24.html
+2026-12-02 14:32:21,556 - INFO - Extracted 20 books
+2026-12-02 14:32:21,556 - INFO - Completed page 24. Total collected: 480
+2026-12-02 14:32:21,557 - INFO - Starting page 25
+2026-12-02 14:32:21,943 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-25.html
+2026-12-02 14:32:21,970 - INFO - Extracted 20 books
+2026-12-02 14:32:21,971 - INFO - Completed page 25. Total collected: 500
+2026-12-02 14:32:21,971 - INFO - Starting page 26
+2026-12-02 14:32:22,433 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-26.html
+2026-12-02 14:32:22,469 - INFO - Extracted 20 books
+2026-12-02 14:32:22,470 - INFO - Completed page 26. Total collected: 520
+2026-12-02 14:32:22,470 - INFO - Starting page 27
+2026-12-02 14:32:22,929 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-27.html
+2026-12-02 14:32:22,961 - INFO - Extracted 20 books
+2026-12-02 14:32:22,961 - INFO - Completed page 27. Total collected: 540
+2026-12-02 14:32:22,962 - INFO - Starting page 28
+2026-12-02 14:32:23,275 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-28.html
+2026-12-02 14:32:23,304 - INFO - Extracted 20 books
+2026-12-02 14:32:23,304 - INFO - Completed page 28. Total collected: 560
+2026-12-02 14:32:23,304 - INFO - Starting page 29
+2026-12-02 14:32:24,265 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-29.html
+2026-12-02 14:32:24,297 - INFO - Extracted 20 books
+2026-12-02 14:32:24,297 - INFO - Completed page 29. Total collected: 580
+2026-12-02 14:32:24,298 - INFO - Starting page 30
+2026-12-02 14:32:24,586 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-30.html
+2026-12-02 14:32:24,614 - INFO - Extracted 20 books
+2026-12-02 14:32:24,614 - INFO - Completed page 30. Total collected: 600
+2026-12-02 14:32:24,615 - INFO - Starting page 31
+2026-12-02 14:32:24,938 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-31.html
+2026-12-02 14:32:24,969 - INFO - Extracted 20 books
+2026-12-02 14:32:24,969 - INFO - Completed page 31. Total collected: 620
+2026-12-02 14:32:24,970 - INFO - Starting page 32
+2026-12-02 14:32:25,346 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-32.html
+2026-12-02 14:32:25,379 - INFO - Extracted 20 books
+2026-12-02 14:32:25,379 - INFO - Completed page 32. Total collected: 640
+2026-12-02 14:32:25,380 - INFO - Starting page 33
+2026-12-02 14:32:25,670 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-33.html
+2026-12-02 14:32:25,706 - INFO - Extracted 20 books
+2026-12-02 14:32:25,706 - INFO - Completed page 33. Total collected: 660
+2026-12-02 14:32:25,707 - INFO - Starting page 34
+2026-12-02 14:32:26,146 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-34.html
+2026-12-02 14:32:26,179 - INFO - Extracted 20 books
+2026-12-02 14:32:26,179 - INFO - Completed page 34. Total collected: 680
+2026-12-02 14:32:26,180 - INFO - Starting page 35
+2026-12-02 14:32:26,581 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-35.html
+2026-12-02 14:32:26,609 - INFO - Extracted 20 books
+2026-12-02 14:32:26,609 - INFO - Completed page 35. Total collected: 700
+2026-12-02 14:32:26,609 - INFO - Starting page 36
+2026-12-02 14:32:26,951 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-36.html
+2026-12-02 14:32:26,978 - INFO - Extracted 20 books
+2026-12-02 14:32:26,978 - INFO - Completed page 36. Total collected: 720
+2026-12-02 14:32:26,979 - INFO - Starting page 37
+2026-12-02 14:32:27,964 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-37.html
+2026-12-02 14:32:27,989 - INFO - Extracted 20 books
+2026-12-02 14:32:27,990 - INFO - Completed page 37. Total collected: 740
+2026-12-02 14:32:27,990 - INFO - Starting page 38
+2026-12-02 14:32:33,404 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-38.html
+2026-12-02 14:32:33,437 - INFO - Extracted 20 books
+2026-12-02 14:32:33,437 - INFO - Completed page 38. Total collected: 760
+2026-12-02 14:32:33,438 - INFO - Starting page 39
+2026-12-02 14:32:35,231 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-39.html
+2026-12-02 14:32:35,265 - INFO - Extracted 20 books
+2026-12-02 14:32:35,266 - INFO - Completed page 39. Total collected: 780
+2026-12-02 14:32:35,266 - INFO - Starting page 40
+2026-12-02 14:32:35,570 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-40.html
+2026-12-02 14:32:35,610 - INFO - Extracted 20 books
+2026-12-02 14:32:35,611 - INFO - Completed page 40. Total collected: 800
+2026-12-02 14:32:35,611 - INFO - Starting page 41
+2026-12-02 14:32:35,956 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-41.html
+2026-12-02 14:32:35,982 - INFO - Extracted 20 books
+2026-12-02 14:32:35,982 - INFO - Completed page 41. Total collected: 820
+2026-12-02 14:32:35,983 - INFO - Starting page 42
+2026-12-02 14:32:36,329 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-42.html
+2026-12-02 14:32:36,361 - INFO - Extracted 20 books
+2026-12-02 14:32:36,361 - INFO - Completed page 42. Total collected: 840
+2026-12-02 14:32:36,361 - INFO - Starting page 43
+2026-12-02 14:32:36,747 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-43.html
+2026-12-02 14:32:36,776 - INFO - Extracted 20 books
+2026-12-02 14:32:36,776 - INFO - Completed page 43. Total collected: 860
+2026-12-02 14:32:36,779 - INFO - Starting page 44
+2026-12-02 14:32:37,238 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-44.html
+2026-12-02 14:32:37,271 - INFO - Extracted 20 books
+2026-12-02 14:32:37,272 - INFO - Completed page 44. Total collected: 880
+2026-12-02 14:32:37,272 - INFO - Starting page 45
+2026-12-02 14:32:40,674 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-45.html
+2026-12-02 14:32:40,707 - INFO - Extracted 20 books
+2026-12-02 14:32:40,707 - INFO - Completed page 45. Total collected: 900
+2026-12-02 14:32:40,707 - INFO - Starting page 46
+2026-12-02 14:32:42,394 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-46.html
+2026-12-02 14:32:42,427 - INFO - Extracted 20 books
+2026-12-02 14:32:42,427 - INFO - Completed page 46. Total collected: 920
+2026-12-02 14:32:42,428 - INFO - Starting page 47
+2026-12-02 14:32:43,980 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-47.html
+2026-12-02 14:32:44,017 - INFO - Extracted 20 books
+2026-12-02 14:32:44,018 - INFO - Completed page 47. Total collected: 940
+2026-12-02 14:32:44,018 - INFO - Starting page 48
+2026-12-02 14:32:44,797 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-48.html
+2026-12-02 14:32:44,822 - INFO - Extracted 20 books
+2026-12-02 14:32:44,823 - INFO - Completed page 48. Total collected: 960
+2026-12-02 14:32:44,823 - INFO - Starting page 49
+2026-12-02 14:32:45,459 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-49.html
+2026-12-02 14:32:45,493 - INFO - Extracted 20 books
+2026-12-02 14:32:45,494 - INFO - Completed page 49. Total collected: 980
+2026-12-02 14:32:45,494 - INFO - Starting page 50
+2026-12-02 14:32:47,244 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-50.html
+2026-12-02 14:32:47,277 - INFO - Extracted 20 books
+2026-12-02 14:32:47,277 - INFO - Completed page 50. Total collected: 1000
+2026-12-02 14:32:47,278 - INFO - Starting page 51
+2026-12-02 14:32:47,607 - ERROR - Request failed for https://books.toscrape.com/catalogue/page-51.html: 404 Client Error: Not Found for url: https://books.toscrape.com/catalogue/page-51.html
+2026-12-02 14:32:47,607 - INFO - Stopping pagination at page 51
+2026-12-02 14:32:47,654 - INFO - Successfully saved 1000 books to books.csv
+2026-12-02 14:32:47,656 - INFO - Scraper pipeline finished. Total books: 1000
+2026-12-02 14:42:11,953 - INFO - Scraper pipeline started
+2026-12-02 14:42:11,953 - INFO - Starting page 1
+2026-12-02 14:42:13,680 - INFO - Successfully fetched: https://books.toscrape.com/
+2026-12-02 14:42:13,708 - INFO - Extracted 20 books
+2026-12-02 14:42:13,708 - INFO - Completed page 1. Total collected: 20
+2026-12-02 14:42:13,709 - INFO - Starting page 2
+2026-12-02 14:42:15,212 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-2.html
+2026-12-02 14:42:15,299 - INFO - Extracted 20 books
+2026-12-02 14:42:15,300 - INFO - Completed page 2. Total collected: 40
+2026-12-02 14:42:15,300 - INFO - Starting page 3
+2026-12-02 14:42:15,932 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-3.html
+2026-12-02 14:42:16,017 - INFO - Extracted 20 books
+2026-12-02 14:42:16,017 - INFO - Completed page 3. Total collected: 60
+2026-12-02 14:42:16,018 - INFO - Starting page 4
+2026-12-02 14:42:16,845 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-4.html
+2026-12-02 14:42:16,927 - INFO - Extracted 20 books
+2026-12-02 14:42:16,929 - INFO - Completed page 4. Total collected: 80
+2026-12-02 14:42:16,930 - INFO - Starting page 5
+2026-12-02 14:42:18,287 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-5.html
+2026-12-02 14:42:18,388 - INFO - Extracted 20 books
+2026-12-02 14:42:18,389 - INFO - Completed page 5. Total collected: 100
+2026-12-02 14:42:18,390 - INFO - Starting page 6
+2026-12-02 14:42:19,397 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-6.html
+2026-12-02 14:42:19,499 - INFO - Extracted 20 books
+2026-12-02 14:42:19,501 - INFO - Completed page 6. Total collected: 120
+2026-12-02 14:42:19,501 - INFO - Starting page 7
+2026-12-02 14:42:20,055 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-7.html
+2026-12-02 14:42:20,163 - INFO - Extracted 20 books
+2026-12-02 14:42:20,164 - INFO - Completed page 7. Total collected: 140
+2026-12-02 14:42:20,165 - INFO - Starting page 8
+2026-12-02 14:42:20,716 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-8.html
+2026-12-02 14:42:20,857 - INFO - Extracted 20 books
+2026-12-02 14:42:20,860 - INFO - Completed page 8. Total collected: 160
+2026-12-02 14:42:20,860 - INFO - Starting page 9
+2026-12-02 14:42:21,492 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-9.html
+2026-12-02 14:42:21,588 - INFO - Extracted 20 books
+2026-12-02 14:42:21,589 - INFO - Completed page 9. Total collected: 180
+2026-12-02 14:42:21,590 - INFO - Starting page 10
+2026-12-02 14:42:22,137 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-10.html
+2026-12-02 14:42:22,242 - INFO - Extracted 20 books
+2026-12-02 14:42:22,244 - INFO - Completed page 10. Total collected: 200
+2026-12-02 14:42:22,244 - INFO - Starting page 11
+2026-12-02 14:42:22,902 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-11.html
+2026-12-02 14:42:23,000 - INFO - Extracted 20 books
+2026-12-02 14:42:23,002 - INFO - Completed page 11. Total collected: 220
+2026-12-02 14:42:23,003 - INFO - Starting page 12
+2026-12-02 14:42:23,637 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-12.html
+2026-12-02 14:42:23,731 - INFO - Extracted 20 books
+2026-12-02 14:42:23,732 - INFO - Completed page 12. Total collected: 240
+2026-12-02 14:42:23,733 - INFO - Starting page 13
+2026-12-02 14:42:24,518 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-13.html
+2026-12-02 14:42:24,570 - INFO - Extracted 20 books
+2026-12-02 14:42:24,572 - INFO - Completed page 13. Total collected: 260
+2026-12-02 14:42:24,573 - INFO - Starting page 14
+2026-12-02 14:42:25,260 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-14.html
+2026-12-02 14:42:25,341 - INFO - Extracted 20 books
+2026-12-02 14:42:25,342 - INFO - Completed page 14. Total collected: 280
+2026-12-02 14:42:25,343 - INFO - Starting page 15
+2026-12-02 14:42:25,973 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-15.html
+2026-12-02 14:42:26,055 - INFO - Extracted 20 books
+2026-12-02 14:42:26,056 - INFO - Completed page 15. Total collected: 300
+2026-12-02 14:42:26,056 - INFO - Starting page 16
+2026-12-02 14:42:26,730 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-16.html
+2026-12-02 14:42:26,830 - INFO - Extracted 20 books
+2026-12-02 14:42:26,830 - INFO - Completed page 16. Total collected: 320
+2026-12-02 14:42:26,831 - INFO - Starting page 17
+2026-12-02 14:42:27,458 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-17.html
+2026-12-02 14:42:27,549 - INFO - Extracted 20 books
+2026-12-02 14:42:27,550 - INFO - Completed page 17. Total collected: 340
+2026-12-02 14:42:27,550 - INFO - Starting page 18
+2026-12-02 14:42:28,145 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-18.html
+2026-12-02 14:42:28,244 - INFO - Extracted 20 books
+2026-12-02 14:42:28,245 - INFO - Completed page 18. Total collected: 360
+2026-12-02 14:42:28,245 - INFO - Starting page 19
+2026-12-02 14:42:28,799 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-19.html
+2026-12-02 14:42:28,898 - INFO - Extracted 20 books
+2026-12-02 14:42:28,900 - INFO - Completed page 19. Total collected: 380
+2026-12-02 14:42:28,901 - INFO - Starting page 20
+2026-12-02 14:42:29,645 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-20.html
+2026-12-02 14:42:29,736 - INFO - Extracted 20 books
+2026-12-02 14:42:29,737 - INFO - Completed page 20. Total collected: 400
+2026-12-02 14:42:29,739 - INFO - Starting page 21
+2026-12-02 14:42:30,637 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-21.html
+2026-12-02 14:42:30,743 - INFO - Extracted 20 books
+2026-12-02 14:42:30,744 - INFO - Completed page 21. Total collected: 420
+2026-12-02 14:42:30,745 - INFO - Starting page 22
+2026-12-02 14:42:31,370 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-22.html
+2026-12-02 14:42:31,472 - INFO - Extracted 20 books
+2026-12-02 14:42:31,474 - INFO - Completed page 22. Total collected: 440
+2026-12-02 14:42:31,474 - INFO - Starting page 23
+2026-12-02 14:42:32,065 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-23.html
+2026-12-02 14:42:32,168 - INFO - Extracted 20 books
+2026-12-02 14:42:32,170 - INFO - Completed page 23. Total collected: 460
+2026-12-02 14:42:32,170 - INFO - Starting page 24
+2026-12-02 14:42:32,729 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-24.html
+2026-12-02 14:42:32,818 - INFO - Extracted 20 books
+2026-12-02 14:42:32,819 - INFO - Completed page 24. Total collected: 480
+2026-12-02 14:42:32,820 - INFO - Starting page 25
+2026-12-02 14:42:33,619 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-25.html
+2026-12-02 14:42:33,701 - INFO - Extracted 20 books
+2026-12-02 14:42:33,702 - INFO - Completed page 25. Total collected: 500
+2026-12-02 14:42:33,703 - INFO - Starting page 26
+2026-12-02 14:42:34,249 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-26.html
+2026-12-02 14:42:34,360 - INFO - Extracted 20 books
+2026-12-02 14:42:34,361 - INFO - Completed page 26. Total collected: 520
+2026-12-02 14:42:34,362 - INFO - Starting page 27
+2026-12-02 14:42:35,122 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-27.html
+2026-12-02 14:42:35,219 - INFO - Extracted 20 books
+2026-12-02 14:42:35,220 - INFO - Completed page 27. Total collected: 540
+2026-12-02 14:42:35,221 - INFO - Starting page 28
+2026-12-02 14:42:35,852 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-28.html
+2026-12-02 14:42:35,958 - INFO - Extracted 20 books
+2026-12-02 14:42:35,959 - INFO - Completed page 28. Total collected: 560
+2026-12-02 14:42:35,960 - INFO - Starting page 29
+2026-12-02 14:42:36,589 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-29.html
+2026-12-02 14:42:36,672 - INFO - Extracted 20 books
+2026-12-02 14:42:36,674 - INFO - Completed page 29. Total collected: 580
+2026-12-02 14:42:36,674 - INFO - Starting page 30
+2026-12-02 14:42:37,235 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-30.html
+2026-12-02 14:42:37,335 - INFO - Extracted 20 books
+2026-12-02 14:42:37,336 - INFO - Completed page 30. Total collected: 600
+2026-12-02 14:42:37,340 - INFO - Starting page 31
+2026-12-02 14:42:37,903 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-31.html
+2026-12-02 14:42:37,936 - INFO - Extracted 20 books
+2026-12-02 14:42:37,936 - INFO - Completed page 31. Total collected: 620
+2026-12-02 14:42:37,937 - INFO - Starting page 32
+2026-12-02 14:42:38,712 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-32.html
+2026-12-02 14:42:38,739 - INFO - Extracted 20 books
+2026-12-02 14:42:38,740 - INFO - Completed page 32. Total collected: 640
+2026-12-02 14:42:38,740 - INFO - Starting page 33
+2026-12-02 14:42:39,283 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-33.html
+2026-12-02 14:42:39,318 - INFO - Extracted 20 books
+2026-12-02 14:42:39,319 - INFO - Completed page 33. Total collected: 660
+2026-12-02 14:42:39,319 - INFO - Starting page 34
+2026-12-02 14:42:39,865 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-34.html
+2026-12-02 14:42:39,897 - INFO - Extracted 20 books
+2026-12-02 14:42:39,898 - INFO - Completed page 34. Total collected: 680
+2026-12-02 14:42:39,899 - INFO - Starting page 35
+2026-12-02 14:42:40,551 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-35.html
+2026-12-02 14:42:40,579 - INFO - Extracted 20 books
+2026-12-02 14:42:40,580 - INFO - Completed page 35. Total collected: 700
+2026-12-02 14:42:40,580 - INFO - Starting page 36
+2026-12-02 14:42:41,209 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-36.html
+2026-12-02 14:42:41,248 - INFO - Extracted 20 books
+2026-12-02 14:42:41,248 - INFO - Completed page 36. Total collected: 720
+2026-12-02 14:42:41,248 - INFO - Starting page 37
+2026-12-02 14:42:41,917 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-37.html
+2026-12-02 14:42:41,951 - INFO - Extracted 20 books
+2026-12-02 14:42:41,953 - INFO - Completed page 37. Total collected: 740
+2026-12-02 14:42:41,953 - INFO - Starting page 38
+2026-12-02 14:42:42,658 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-38.html
+2026-12-02 14:42:42,692 - INFO - Extracted 20 books
+2026-12-02 14:42:42,693 - INFO - Completed page 38. Total collected: 760
+2026-12-02 14:42:42,693 - INFO - Starting page 39
+2026-12-02 14:42:43,311 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-39.html
+2026-12-02 14:42:43,342 - INFO - Extracted 20 books
+2026-12-02 14:42:43,343 - INFO - Completed page 39. Total collected: 780
+2026-12-02 14:42:43,343 - INFO - Starting page 40
+2026-12-02 14:42:43,910 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-40.html
+2026-12-02 14:42:43,950 - INFO - Extracted 20 books
+2026-12-02 14:42:43,950 - INFO - Completed page 40. Total collected: 800
+2026-12-02 14:42:43,951 - INFO - Starting page 41
+2026-12-02 14:42:44,512 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-41.html
+2026-12-02 14:42:44,542 - INFO - Extracted 20 books
+2026-12-02 14:42:44,542 - INFO - Completed page 41. Total collected: 820
+2026-12-02 14:42:44,542 - INFO - Starting page 42
+2026-12-02 14:42:45,127 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-42.html
+2026-12-02 14:42:45,161 - INFO - Extracted 20 books
+2026-12-02 14:42:45,163 - INFO - Completed page 42. Total collected: 840
+2026-12-02 14:42:45,163 - INFO - Starting page 43
+2026-12-02 14:42:45,712 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-43.html
+2026-12-02 14:42:45,744 - INFO - Extracted 20 books
+2026-12-02 14:42:45,745 - INFO - Completed page 43. Total collected: 860
+2026-12-02 14:42:45,745 - INFO - Starting page 44
+2026-12-02 14:42:46,381 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-44.html
+2026-12-02 14:42:46,424 - INFO - Extracted 20 books
+2026-12-02 14:42:46,424 - INFO - Completed page 44. Total collected: 880
+2026-12-02 14:42:46,425 - INFO - Starting page 45
+2026-12-02 14:42:47,263 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-45.html
+2026-12-02 14:42:47,294 - INFO - Extracted 20 books
+2026-12-02 14:42:47,294 - INFO - Completed page 45. Total collected: 900
+2026-12-02 14:42:47,294 - INFO - Starting page 46
+2026-12-02 14:42:47,583 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-46.html
+2026-12-02 14:42:47,617 - INFO - Extracted 20 books
+2026-12-02 14:42:47,617 - INFO - Completed page 46. Total collected: 920
+2026-12-02 14:42:47,618 - INFO - Starting page 47
+2026-12-02 14:42:47,899 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-47.html
+2026-12-02 14:42:47,937 - INFO - Extracted 20 books
+2026-12-02 14:42:47,937 - INFO - Completed page 47. Total collected: 940
+2026-12-02 14:42:47,938 - INFO - Starting page 48
+2026-12-02 14:42:48,215 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-48.html
+2026-12-02 14:42:48,245 - INFO - Extracted 20 books
+2026-12-02 14:42:48,245 - INFO - Completed page 48. Total collected: 960
+2026-12-02 14:42:48,246 - INFO - Starting page 49
+2026-12-02 14:42:48,527 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-49.html
+2026-12-02 14:42:48,558 - INFO - Extracted 20 books
+2026-12-02 14:42:48,559 - INFO - Completed page 49. Total collected: 980
+2026-12-02 14:42:48,559 - INFO - Starting page 50
+2026-12-02 14:42:48,850 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-50.html
+2026-12-02 14:42:48,882 - INFO - Extracted 20 books
+2026-12-02 14:42:48,883 - INFO - Completed page 50. Total collected: 1000
+2026-12-02 14:42:48,883 - INFO - Starting page 51
+2026-12-02 14:42:49,250 - ERROR - Request failed for https://books.toscrape.com/catalogue/page-51.html: 404 Client Error: Not Found for url: https://books.toscrape.com/catalogue/page-51.html
+2026-12-02 14:42:49,251 - INFO - Stopping pagination at page 51
+2026-12-02 14:42:49,289 - INFO - Successfully saved 1000 books to books.csv
+2026-12-02 14:42:49,312 - INFO - Successfully saved 1000 books to books.json
+2026-12-02 14:42:49,313 - INFO - Scraper pipeline finished. Total books: 1000
+2026-12-02 15:15:44,984 - INFO - Scraper pipeline started
+2026-12-02 15:15:44,984 - INFO - Starting page 1
+2026-12-02 15:15:46,705 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-1.html
+2026-12-02 15:15:46,716 - INFO - Extracted 20 books
+2026-12-02 15:15:46,716 - INFO - Completed page 1. Total collected: 20
+2026-12-02 15:15:46,716 - INFO - Starting page 2
+2026-12-02 15:15:48,081 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-2.html
+2026-12-02 15:15:48,094 - INFO - Extracted 20 books
+2026-12-02 15:15:48,094 - INFO - Completed page 2. Total collected: 40
+2026-12-02 15:15:48,094 - INFO - Starting page 3
+2026-12-02 15:15:49,492 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-3.html
+2026-12-02 15:15:49,504 - INFO - Extracted 20 books
+2026-12-02 15:15:49,505 - INFO - Completed page 3. Total collected: 60
+2026-12-02 15:15:49,505 - INFO - Starting page 4
+2026-12-02 15:15:51,315 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-4.html
+2026-12-02 15:15:51,328 - INFO - Extracted 20 books
+2026-12-02 15:15:51,328 - INFO - Completed page 4. Total collected: 80
+2026-12-02 15:15:51,328 - INFO - Starting page 5
+2026-12-02 15:15:52,810 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-5.html
+2026-12-02 15:15:52,869 - INFO - Extracted 20 books
+2026-12-02 15:15:52,870 - INFO - Completed page 5. Total collected: 100
+2026-12-02 15:15:52,871 - INFO - Starting page 6
+2026-12-02 15:15:54,308 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-6.html
+2026-12-02 15:15:54,432 - INFO - Extracted 20 books
+2026-12-02 15:15:54,433 - INFO - Completed page 6. Total collected: 120
+2026-12-02 15:15:54,434 - INFO - Starting page 7
+2026-12-02 15:15:55,844 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-7.html
+2026-12-02 15:15:56,012 - INFO - Extracted 20 books
+2026-12-02 15:15:56,014 - INFO - Completed page 7. Total collected: 140
+2026-12-02 15:15:56,014 - INFO - Starting page 8
+2026-12-02 15:15:57,382 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-8.html
+2026-12-02 15:15:57,549 - INFO - Extracted 20 books
+2026-12-02 15:15:57,550 - INFO - Completed page 8. Total collected: 160
+2026-12-02 15:15:57,551 - INFO - Starting page 9
+2026-12-02 15:15:58,966 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-9.html
+2026-12-02 15:15:59,060 - INFO - Extracted 20 books
+2026-12-02 15:15:59,064 - INFO - Completed page 9. Total collected: 180
+2026-12-02 15:15:59,064 - INFO - Starting page 10
+2026-12-02 15:16:00,460 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-10.html
+2026-12-02 15:16:00,589 - INFO - Extracted 20 books
+2026-12-02 15:16:00,590 - INFO - Completed page 10. Total collected: 200
+2026-12-02 15:16:00,590 - INFO - Starting page 11
+2026-12-02 15:16:01,963 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-11.html
+2026-12-02 15:16:02,096 - INFO - Extracted 20 books
+2026-12-02 15:16:02,097 - INFO - Completed page 11. Total collected: 220
+2026-12-02 15:16:02,097 - INFO - Starting page 12
+2026-12-02 15:16:03,455 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-12.html
+2026-12-02 15:16:03,545 - INFO - Extracted 20 books
+2026-12-02 15:16:03,546 - INFO - Completed page 12. Total collected: 240
+2026-12-02 15:16:03,546 - INFO - Starting page 13
+2026-12-02 15:16:04,943 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-13.html
+2026-12-02 15:16:05,025 - INFO - Extracted 20 books
+2026-12-02 15:16:05,027 - INFO - Completed page 13. Total collected: 260
+2026-12-02 15:16:05,028 - INFO - Starting page 14
+2026-12-02 15:16:06,497 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-14.html
+2026-12-02 15:16:06,589 - INFO - Extracted 20 books
+2026-12-02 15:16:06,590 - INFO - Completed page 14. Total collected: 280
+2026-12-02 15:16:06,591 - INFO - Starting page 15
+2026-12-02 15:16:07,981 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-15.html
+2026-12-02 15:16:08,070 - INFO - Extracted 20 books
+2026-12-02 15:16:08,071 - INFO - Completed page 15. Total collected: 300
+2026-12-02 15:16:08,072 - INFO - Starting page 16
+2026-12-02 15:16:09,434 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-16.html
+2026-12-02 15:16:09,540 - INFO - Extracted 20 books
+2026-12-02 15:16:09,541 - INFO - Completed page 16. Total collected: 320
+2026-12-02 15:16:09,543 - INFO - Starting page 17
+2026-12-02 15:16:11,024 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-17.html
+2026-12-02 15:16:11,107 - INFO - Extracted 20 books
+2026-12-02 15:16:11,108 - INFO - Completed page 17. Total collected: 340
+2026-12-02 15:16:11,109 - INFO - Starting page 18
+2026-12-02 15:16:12,585 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-18.html
+2026-12-02 15:16:12,723 - INFO - Extracted 20 books
+2026-12-02 15:16:12,724 - INFO - Completed page 18. Total collected: 360
+2026-12-02 15:16:12,724 - INFO - Starting page 19
+2026-12-02 15:16:14,116 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-19.html
+2026-12-02 15:16:14,215 - INFO - Extracted 20 books
+2026-12-02 15:16:14,217 - INFO - Completed page 19. Total collected: 380
+2026-12-02 15:16:14,218 - INFO - Starting page 20
+2026-12-02 15:16:15,606 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-20.html
+2026-12-02 15:16:15,695 - INFO - Extracted 20 books
+2026-12-02 15:16:15,696 - INFO - Completed page 20. Total collected: 400
+2026-12-02 15:16:15,696 - INFO - Starting page 21
+2026-12-02 15:16:17,083 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-21.html
+2026-12-02 15:16:17,158 - INFO - Extracted 20 books
+2026-12-02 15:16:17,158 - INFO - Completed page 21. Total collected: 420
+2026-12-02 15:16:17,159 - INFO - Starting page 22
+2026-12-02 15:16:19,659 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-22.html
+2026-12-02 15:16:19,755 - INFO - Extracted 20 books
+2026-12-02 15:16:19,757 - INFO - Completed page 22. Total collected: 440
+2026-12-02 15:16:19,759 - INFO - Starting page 23
+2026-12-02 15:16:21,157 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-23.html
+2026-12-02 15:16:21,293 - INFO - Extracted 20 books
+2026-12-02 15:16:21,295 - INFO - Completed page 23. Total collected: 460
+2026-12-02 15:16:21,297 - INFO - Starting page 24
+2026-12-02 15:16:22,693 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-24.html
+2026-12-02 15:16:22,799 - INFO - Extracted 20 books
+2026-12-02 15:16:22,801 - INFO - Completed page 24. Total collected: 480
+2026-12-02 15:16:22,802 - INFO - Starting page 25
+2026-12-02 15:16:24,170 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-25.html
+2026-12-02 15:16:24,311 - INFO - Extracted 20 books
+2026-12-02 15:16:24,313 - INFO - Completed page 25. Total collected: 500
+2026-12-02 15:16:24,316 - INFO - Starting page 26
+2026-12-02 15:16:25,753 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-26.html
+2026-12-02 15:16:25,850 - INFO - Extracted 20 books
+2026-12-02 15:16:25,851 - INFO - Completed page 26. Total collected: 520
+2026-12-02 15:16:25,852 - INFO - Starting page 27
+2026-12-02 15:16:27,247 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-27.html
+2026-12-02 15:16:27,353 - INFO - Extracted 20 books
+2026-12-02 15:16:27,353 - INFO - Completed page 27. Total collected: 540
+2026-12-02 15:16:27,354 - INFO - Starting page 28
+2026-12-02 15:16:28,754 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-28.html
+2026-12-02 15:16:28,878 - INFO - Extracted 20 books
+2026-12-02 15:16:28,879 - INFO - Completed page 28. Total collected: 560
+2026-12-02 15:16:28,880 - INFO - Starting page 29
+2026-12-02 15:16:30,255 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-29.html
+2026-12-02 15:16:30,357 - INFO - Extracted 20 books
+2026-12-02 15:16:30,359 - INFO - Completed page 29. Total collected: 580
+2026-12-02 15:16:30,359 - INFO - Starting page 30
+2026-12-02 15:16:31,779 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-30.html
+2026-12-02 15:16:31,898 - INFO - Extracted 20 books
+2026-12-02 15:16:31,900 - INFO - Completed page 30. Total collected: 600
+2026-12-02 15:16:31,901 - INFO - Starting page 31
+2026-12-02 15:16:33,286 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-31.html
+2026-12-02 15:16:33,358 - INFO - Extracted 20 books
+2026-12-02 15:16:33,363 - INFO - Completed page 31. Total collected: 620
+2026-12-02 15:16:33,364 - INFO - Starting page 32
+2026-12-02 15:16:34,765 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-32.html
+2026-12-02 15:16:34,879 - INFO - Extracted 20 books
+2026-12-02 15:16:34,880 - INFO - Completed page 32. Total collected: 640
+2026-12-02 15:16:34,881 - INFO - Starting page 33
+2026-12-02 15:16:36,259 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-33.html
+2026-12-02 15:16:36,397 - INFO - Extracted 20 books
+2026-12-02 15:16:36,398 - INFO - Completed page 33. Total collected: 660
+2026-12-02 15:16:36,399 - INFO - Starting page 34
+2026-12-02 15:16:37,839 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-34.html
+2026-12-02 15:16:37,972 - INFO - Extracted 20 books
+2026-12-02 15:16:37,973 - INFO - Completed page 34. Total collected: 680
+2026-12-02 15:16:37,974 - INFO - Starting page 35
+2026-12-02 15:16:39,363 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-35.html
+2026-12-02 15:16:39,441 - INFO - Extracted 20 books
+2026-12-02 15:16:39,443 - INFO - Completed page 35. Total collected: 700
+2026-12-02 15:16:39,444 - INFO - Starting page 36
+2026-12-02 15:16:40,874 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-36.html
+2026-12-02 15:16:40,969 - INFO - Extracted 20 books
+2026-12-02 15:16:40,974 - INFO - Completed page 36. Total collected: 720
+2026-12-02 15:16:40,975 - INFO - Starting page 37
+2026-12-02 15:16:42,361 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-37.html
+2026-12-02 15:16:42,478 - INFO - Extracted 20 books
+2026-12-02 15:16:42,481 - INFO - Completed page 37. Total collected: 740
+2026-12-02 15:16:42,482 - INFO - Starting page 38
+2026-12-02 15:16:43,881 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-38.html
+2026-12-02 15:16:44,004 - INFO - Extracted 20 books
+2026-12-02 15:16:44,007 - INFO - Completed page 38. Total collected: 760
+2026-12-02 15:16:44,008 - INFO - Starting page 39
+2026-12-02 15:16:45,662 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-39.html
+2026-12-02 15:16:45,754 - INFO - Extracted 20 books
+2026-12-02 15:16:45,755 - INFO - Completed page 39. Total collected: 780
+2026-12-02 15:16:45,756 - INFO - Starting page 40
+2026-12-02 15:16:47,191 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-40.html
+2026-12-02 15:16:47,290 - INFO - Extracted 20 books
+2026-12-02 15:16:47,292 - INFO - Completed page 40. Total collected: 800
+2026-12-02 15:16:47,292 - INFO - Starting page 41
+2026-12-02 15:16:48,682 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-41.html
+2026-12-02 15:16:48,819 - INFO - Extracted 20 books
+2026-12-02 15:16:48,820 - INFO - Completed page 41. Total collected: 820
+2026-12-02 15:16:48,820 - INFO - Starting page 42
+2026-12-02 15:16:50,179 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-42.html
+2026-12-02 15:16:50,263 - INFO - Extracted 20 books
+2026-12-02 15:16:50,266 - INFO - Completed page 42. Total collected: 840
+2026-12-02 15:16:50,267 - INFO - Starting page 43
+2026-12-02 15:16:51,670 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-43.html
+2026-12-02 15:16:51,765 - INFO - Extracted 20 books
+2026-12-02 15:16:51,768 - INFO - Completed page 43. Total collected: 860
+2026-12-02 15:16:51,769 - INFO - Starting page 44
+2026-12-02 15:16:53,455 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-44.html
+2026-12-02 15:16:53,521 - INFO - Extracted 20 books
+2026-12-02 15:16:53,521 - INFO - Completed page 44. Total collected: 880
+2026-12-02 15:16:53,521 - INFO - Starting page 45
+2026-12-02 15:16:55,355 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-45.html
+2026-12-02 15:16:55,479 - INFO - Extracted 20 books
+2026-12-02 15:16:55,481 - INFO - Completed page 45. Total collected: 900
+2026-12-02 15:16:55,485 - INFO - Starting page 46
+2026-12-02 15:16:57,104 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-46.html
+2026-12-02 15:16:57,257 - INFO - Extracted 20 books
+2026-12-02 15:16:57,258 - INFO - Completed page 46. Total collected: 920
+2026-12-02 15:16:57,259 - INFO - Starting page 47
+2026-12-02 15:16:58,643 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-47.html
+2026-12-02 15:16:58,783 - INFO - Extracted 20 books
+2026-12-02 15:16:58,784 - INFO - Completed page 47. Total collected: 940
+2026-12-02 15:16:58,785 - INFO - Starting page 48
+2026-12-02 15:17:00,184 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-48.html
+2026-12-02 15:17:00,276 - INFO - Extracted 20 books
+2026-12-02 15:17:00,278 - INFO - Completed page 48. Total collected: 960
+2026-12-02 15:17:00,279 - INFO - Starting page 49
+2026-12-02 15:17:01,667 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-49.html
+2026-12-02 15:17:01,782 - INFO - Extracted 20 books
+2026-12-02 15:17:01,784 - INFO - Completed page 49. Total collected: 980
+2026-12-02 15:17:01,785 - INFO - Starting page 50
+2026-12-02 15:17:03,173 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-50.html
+2026-12-02 15:17:03,257 - INFO - Extracted 20 books
+2026-12-02 15:17:03,259 - INFO - Completed page 50. Total collected: 1000
+2026-12-02 15:17:03,260 - INFO - Starting page 51
+2026-12-02 15:17:04,167 - ERROR - Request failed for https://books.toscrape.com/catalogue/page-51.html: 404 Client Error: Not Found for url: https://books.toscrape.com/catalogue/page-51.html
+2026-12-02 15:17:04,173 - INFO - Stopping pagination at page 51
+2026-12-02 15:21:45,934 - INFO - Scraper pipeline started
+2026-12-02 15:21:45,934 - INFO - Starting page 1
+2026-12-02 15:21:47,450 - INFO - Successfully fetched: https://books.toscrape.com/
+2026-12-02 15:21:47,462 - INFO - Extracted 20 books
+2026-12-02 15:21:47,462 - INFO - Completed page 1. Total collected: 20
+2026-12-02 15:21:47,462 - INFO - Starting page 2
+2026-12-02 15:21:47,736 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-2.html
+2026-12-02 15:21:47,749 - INFO - Extracted 20 books
+2026-12-02 15:21:47,749 - INFO - Completed page 2. Total collected: 40
+2026-12-02 15:21:47,750 - INFO - Starting page 3
+2026-12-02 15:21:48,021 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-3.html
+2026-12-02 15:21:48,033 - INFO - Extracted 20 books
+2026-12-02 15:21:48,033 - INFO - Completed page 3. Total collected: 60
+2026-12-02 15:21:48,033 - INFO - Starting page 4
+2026-12-02 15:21:48,313 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-4.html
+2026-12-02 15:21:48,325 - INFO - Extracted 20 books
+2026-12-02 15:21:48,326 - INFO - Completed page 4. Total collected: 80
+2026-12-02 15:21:48,326 - INFO - Starting page 5
+2026-12-02 15:21:48,621 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-5.html
+2026-12-02 15:21:48,633 - INFO - Extracted 20 books
+2026-12-02 15:21:48,633 - INFO - Completed page 5. Total collected: 100
+2026-12-02 15:21:48,633 - INFO - Starting page 6
+2026-12-02 15:21:48,930 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-6.html
+2026-12-02 15:21:48,941 - INFO - Extracted 20 books
+2026-12-02 15:21:48,941 - INFO - Completed page 6. Total collected: 120
+2026-12-02 15:21:48,941 - INFO - Starting page 7
+2026-12-02 15:21:49,216 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-7.html
+2026-12-02 15:21:49,229 - INFO - Extracted 20 books
+2026-12-02 15:21:49,229 - INFO - Completed page 7. Total collected: 140
+2026-12-02 15:21:49,230 - INFO - Starting page 8
+2026-12-02 15:21:49,521 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-8.html
+2026-12-02 15:21:49,545 - INFO - Extracted 20 books
+2026-12-02 15:21:49,545 - INFO - Completed page 8. Total collected: 160
+2026-12-02 15:21:49,546 - INFO - Starting page 9
+2026-12-02 15:21:49,828 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-9.html
+2026-12-02 15:21:49,840 - INFO - Extracted 20 books
+2026-12-02 15:21:49,840 - INFO - Completed page 9. Total collected: 180
+2026-12-02 15:21:49,840 - INFO - Starting page 10
+2026-12-02 15:21:50,116 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-10.html
+2026-12-02 15:21:50,127 - INFO - Extracted 20 books
+2026-12-02 15:21:50,127 - INFO - Completed page 10. Total collected: 200
+2026-12-02 15:21:50,127 - INFO - Starting page 11
+2026-12-02 15:21:50,424 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-11.html
+2026-12-02 15:21:50,436 - INFO - Extracted 20 books
+2026-12-02 15:21:50,436 - INFO - Completed page 11. Total collected: 220
+2026-12-02 15:21:50,436 - INFO - Starting page 12
+2026-12-02 15:21:50,727 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-12.html
+2026-12-02 15:21:50,738 - INFO - Extracted 20 books
+2026-12-02 15:21:50,738 - INFO - Completed page 12. Total collected: 240
+2026-12-02 15:21:50,739 - INFO - Starting page 13
+2026-12-02 15:21:51,054 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-13.html
+2026-12-02 15:21:51,064 - INFO - Extracted 20 books
+2026-12-02 15:21:51,065 - INFO - Completed page 13. Total collected: 260
+2026-12-02 15:21:51,065 - INFO - Starting page 14
+2026-12-02 15:21:51,364 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-14.html
+2026-12-02 15:21:51,375 - INFO - Extracted 20 books
+2026-12-02 15:21:51,375 - INFO - Completed page 14. Total collected: 280
+2026-12-02 15:21:51,375 - INFO - Starting page 15
+2026-12-02 15:21:51,650 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-15.html
+2026-12-02 15:21:51,663 - INFO - Extracted 20 books
+2026-12-02 15:21:51,663 - INFO - Completed page 15. Total collected: 300
+2026-12-02 15:21:51,663 - INFO - Starting page 16
+2026-12-02 15:21:51,956 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-16.html
+2026-12-02 15:21:51,971 - INFO - Extracted 20 books
+2026-12-02 15:21:51,971 - INFO - Completed page 16. Total collected: 320
+2026-12-02 15:21:51,971 - INFO - Starting page 17
+2026-12-02 15:21:52,281 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-17.html
+2026-12-02 15:21:52,292 - INFO - Extracted 20 books
+2026-12-02 15:21:52,292 - INFO - Completed page 17. Total collected: 340
+2026-12-02 15:21:52,293 - INFO - Starting page 18
+2026-12-02 15:21:52,624 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-18.html
+2026-12-02 15:21:52,640 - INFO - Extracted 20 books
+2026-12-02 15:21:52,640 - INFO - Completed page 18. Total collected: 360
+2026-12-02 15:21:52,640 - INFO - Starting page 19
+2026-12-02 15:21:52,945 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-19.html
+2026-12-02 15:21:52,957 - INFO - Extracted 20 books
+2026-12-02 15:21:52,957 - INFO - Completed page 19. Total collected: 380
+2026-12-02 15:21:52,957 - INFO - Starting page 20
+2026-12-02 15:21:53,240 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-20.html
+2026-12-02 15:21:53,251 - INFO - Extracted 20 books
+2026-12-02 15:21:53,251 - INFO - Completed page 20. Total collected: 400
+2026-12-02 15:21:53,252 - INFO - Starting page 21
+2026-12-02 15:21:53,550 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-21.html
+2026-12-02 15:21:53,560 - INFO - Extracted 20 books
+2026-12-02 15:21:53,561 - INFO - Completed page 21. Total collected: 420
+2026-12-02 15:21:53,561 - INFO - Starting page 22
+2026-12-02 15:21:53,853 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-22.html
+2026-12-02 15:21:53,866 - INFO - Extracted 20 books
+2026-12-02 15:21:53,866 - INFO - Completed page 22. Total collected: 440
+2026-12-02 15:21:53,866 - INFO - Starting page 23
+2026-12-02 15:21:54,158 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-23.html
+2026-12-02 15:21:54,170 - INFO - Extracted 20 books
+2026-12-02 15:21:54,170 - INFO - Completed page 23. Total collected: 460
+2026-12-02 15:21:54,170 - INFO - Starting page 24
+2026-12-02 15:21:54,455 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-24.html
+2026-12-02 15:21:54,466 - INFO - Extracted 20 books
+2026-12-02 15:21:54,466 - INFO - Completed page 24. Total collected: 480
+2026-12-02 15:21:54,466 - INFO - Starting page 25
+2026-12-02 15:21:54,779 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-25.html
+2026-12-02 15:21:54,792 - INFO - Extracted 20 books
+2026-12-02 15:21:54,792 - INFO - Completed page 25. Total collected: 500
+2026-12-02 15:21:54,792 - INFO - Starting page 26
+2026-12-02 15:21:55,091 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-26.html
+2026-12-02 15:21:55,105 - INFO - Extracted 20 books
+2026-12-02 15:21:55,106 - INFO - Completed page 26. Total collected: 520
+2026-12-02 15:21:55,106 - INFO - Starting page 27
+2026-12-02 15:21:55,409 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-27.html
+2026-12-02 15:21:55,420 - INFO - Extracted 20 books
+2026-12-02 15:21:55,420 - INFO - Completed page 27. Total collected: 540
+2026-12-02 15:21:55,420 - INFO - Starting page 28
+2026-12-02 15:21:55,698 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-28.html
+2026-12-02 15:21:55,714 - INFO - Extracted 20 books
+2026-12-02 15:21:55,714 - INFO - Completed page 28. Total collected: 560
+2026-12-02 15:21:55,714 - INFO - Starting page 29
+2026-12-02 15:21:56,025 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-29.html
+2026-12-02 15:21:56,041 - INFO - Extracted 20 books
+2026-12-02 15:21:56,041 - INFO - Completed page 29. Total collected: 580
+2026-12-02 15:21:56,041 - INFO - Starting page 30
+2026-12-02 15:21:56,343 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-30.html
+2026-12-02 15:21:56,359 - INFO - Extracted 20 books
+2026-12-02 15:21:56,359 - INFO - Completed page 30. Total collected: 600
+2026-12-02 15:21:56,359 - INFO - Starting page 31
+2026-12-02 15:21:56,648 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-31.html
+2026-12-02 15:21:56,659 - INFO - Extracted 20 books
+2026-12-02 15:21:56,659 - INFO - Completed page 31. Total collected: 620
+2026-12-02 15:21:56,659 - INFO - Starting page 32
+2026-12-02 15:21:56,960 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-32.html
+2026-12-02 15:21:56,974 - INFO - Extracted 20 books
+2026-12-02 15:21:56,974 - INFO - Completed page 32. Total collected: 640
+2026-12-02 15:21:56,975 - INFO - Starting page 33
+2026-12-02 15:21:57,249 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-33.html
+2026-12-02 15:21:57,262 - INFO - Extracted 20 books
+2026-12-02 15:21:57,263 - INFO - Completed page 33. Total collected: 660
+2026-12-02 15:21:57,263 - INFO - Starting page 34
+2026-12-02 15:21:57,557 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-34.html
+2026-12-02 15:21:57,569 - INFO - Extracted 20 books
+2026-12-02 15:21:57,569 - INFO - Completed page 34. Total collected: 680
+2026-12-02 15:21:57,569 - INFO - Starting page 35
+2026-12-02 15:21:57,878 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-35.html
+2026-12-02 15:21:57,890 - INFO - Extracted 20 books
+2026-12-02 15:21:57,890 - INFO - Completed page 35. Total collected: 700
+2026-12-02 15:21:57,890 - INFO - Starting page 36
+2026-12-02 15:21:58,179 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-36.html
+2026-12-02 15:21:58,190 - INFO - Extracted 20 books
+2026-12-02 15:21:58,190 - INFO - Completed page 36. Total collected: 720
+2026-12-02 15:21:58,190 - INFO - Starting page 37
+2026-12-02 15:21:58,472 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-37.html
+2026-12-02 15:21:58,485 - INFO - Extracted 20 books
+2026-12-02 15:21:58,486 - INFO - Completed page 37. Total collected: 740
+2026-12-02 15:21:58,486 - INFO - Starting page 38
+2026-12-02 15:21:58,804 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-38.html
+2026-12-02 15:21:58,815 - INFO - Extracted 20 books
+2026-12-02 15:21:58,815 - INFO - Completed page 38. Total collected: 760
+2026-12-02 15:21:58,816 - INFO - Starting page 39
+2026-12-02 15:21:59,123 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-39.html
+2026-12-02 15:21:59,137 - INFO - Extracted 20 books
+2026-12-02 15:21:59,137 - INFO - Completed page 39. Total collected: 780
+2026-12-02 15:21:59,137 - INFO - Starting page 40
+2026-12-02 15:21:59,421 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-40.html
+2026-12-02 15:21:59,434 - INFO - Extracted 20 books
+2026-12-02 15:21:59,435 - INFO - Completed page 40. Total collected: 800
+2026-12-02 15:21:59,435 - INFO - Starting page 41
+2026-12-02 15:21:59,738 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-41.html
+2026-12-02 15:21:59,749 - INFO - Extracted 20 books
+2026-12-02 15:21:59,749 - INFO - Completed page 41. Total collected: 820
+2026-12-02 15:21:59,749 - INFO - Starting page 42
+2026-12-02 15:22:00,081 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-42.html
+2026-12-02 15:22:00,093 - INFO - Extracted 20 books
+2026-12-02 15:22:00,093 - INFO - Completed page 42. Total collected: 840
+2026-12-02 15:22:00,093 - INFO - Starting page 43
+2026-12-02 15:22:00,417 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-43.html
+2026-12-02 15:22:00,429 - INFO - Extracted 20 books
+2026-12-02 15:22:00,429 - INFO - Completed page 43. Total collected: 860
+2026-12-02 15:22:00,429 - INFO - Starting page 44
+2026-12-02 15:22:00,715 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-44.html
+2026-12-02 15:22:00,726 - INFO - Extracted 20 books
+2026-12-02 15:22:00,727 - INFO - Completed page 44. Total collected: 880
+2026-12-02 15:22:00,727 - INFO - Starting page 45
+2026-12-02 15:22:01,018 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-45.html
+2026-12-02 15:22:01,029 - INFO - Extracted 20 books
+2026-12-02 15:22:01,030 - INFO - Completed page 45. Total collected: 900
+2026-12-02 15:22:01,030 - INFO - Starting page 46
+2026-12-02 15:22:01,331 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-46.html
+2026-12-02 15:22:01,342 - INFO - Extracted 20 books
+2026-12-02 15:22:01,342 - INFO - Completed page 46. Total collected: 920
+2026-12-02 15:22:01,342 - INFO - Starting page 47
+2026-12-02 15:22:01,650 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-47.html
+2026-12-02 15:22:01,664 - INFO - Extracted 20 books
+2026-12-02 15:22:01,664 - INFO - Completed page 47. Total collected: 940
+2026-12-02 15:22:01,664 - INFO - Starting page 48
+2026-12-02 15:22:01,946 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-48.html
+2026-12-02 15:22:01,957 - INFO - Extracted 20 books
+2026-12-02 15:22:01,957 - INFO - Completed page 48. Total collected: 960
+2026-12-02 15:22:01,957 - INFO - Starting page 49
+2026-12-02 15:22:02,242 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-49.html
+2026-12-02 15:22:02,253 - INFO - Extracted 20 books
+2026-12-02 15:22:02,253 - INFO - Completed page 49. Total collected: 980
+2026-12-02 15:22:02,254 - INFO - Starting page 50
+2026-12-02 15:22:02,553 - INFO - Successfully fetched: https://books.toscrape.com/catalogue/page-50.html
+2026-12-02 15:22:02,567 - INFO - Extracted 20 books
+2026-12-02 15:22:02,567 - INFO - Completed page 50. Total collected: 1000
+2026-12-02 15:22:02,567 - INFO - Starting page 51
+2026-12-02 15:22:02,835 - ERROR - Request failed for https://books.toscrape.com/catalogue/page-51.html: 404 Client Error: Not Found for url: https://books.toscrape.com/catalogue/page-51.html
+2026-12-02 15:22:02,836 - INFO - Stopping pagination at page 51
+2026-12-02 15:22:02,837 - INFO - Removed 0 duplicate records
+2026-12-02 15:22:02,842 - INFO - Successfully saved 1000 books to books.csv
+2026-12-02 15:22:02,849 - INFO - Successfully saved 1000 books to books.json
+2026-12-02 15:22:02,849 - INFO - Scraper pipeline finished. Total books: 1000
