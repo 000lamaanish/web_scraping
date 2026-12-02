@@ -1,0 +1,14 @@
+{
+    "original_records": 1000,
+    "cleaned_records": 1000,
+    "records_removed": 0,
+    "missing_values": {
+        "title": 0,
+        "price": 0,
+        "rating": 0,
+        "availability": 0,
+        "product_url": 0
+    },
+    "duplicate_product_urls": 0,
+    "schema_valid": true
+}

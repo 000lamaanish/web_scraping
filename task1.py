@@ -181,6 +181,7 @@ def transform_book(book):
         "product_url": book["product_url"]
     }
 
+
 def remove_duplicates(books):
     unique_books = {}
     for book in books:
@@ -192,6 +193,27 @@ def remove_duplicates(books):
     logging.info("Removed %s duplicate records", removed)
 
     return cleaned_books
+
+def validate_books(books):
+    invalid_books = []
+
+    for book in books:
+        if not book["title"]:
+            invalid_books.append(book)
+        elif not isinstance(book["price"], (int, float)):
+            invalid_books.append(book)
+        elif book["price"] <= 0:
+            invalid_books.append(book)
+
+    logging.info("Total records: %s", len(books))
+    logging.info("Invalid records: %s", len(invalid_books))
+
+    if invalid_books:
+        logging.warning("Data quality check failed!")
+    else:
+        logging.info("Data quality check passed!")
+
+    return invalid_books
 
 def scrape_all_pages():
     all_books = []
@@ -288,6 +310,11 @@ def main():
 
     books = scrape_all_pages()
     books = remove_duplicates(books)
+    invalid_books = validate_books(books)
+
+    if invalid_books:
+       logging.error("Invalid records found. Pipeline stopped.")
+       return
 
     save_to_csv(books)
     save_to_json(books)
